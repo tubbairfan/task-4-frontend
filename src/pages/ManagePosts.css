@@ -1,0 +1,153 @@
+
+.manage-posts-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+
+.manage-posts-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+
+.manage-posts-container input[type="text"],
+.manage-posts-container textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.manage-posts-container input[type="text"]:focus,
+.manage-posts-container textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59,130,246,0.3);
+}
+
+
+.manage-posts-container button {
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #1e1e2f;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.manage-posts-container button:hover {
+  background-color: #111827;
+  transform: scale(1.02);
+}
+
+
+.manage-posts-container h2 {
+  margin-top: 30px;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+.manage-posts-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.manage-posts-container li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: box-shadow 0.2s ease;
+  background-color: #f9fafb;
+}
+
+.manage-posts-container li:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+
+.manage-posts-container li div button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+.manage-posts-container li div button:hover {
+  transform: scale(1.05);
+}
+
+.edit-btn {
+  margin-right: 8px;
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: #fff;
+}
+@media (max-width: 480px) {
+
+  .manage-posts-container {
+    margin: 15px auto;
+    padding: 0 10px;
+  }
+
+  .manage-posts-container form {
+    padding: 12px;
+  }
+
+  .manage-posts-container input[type="text"],
+  .manage-posts-container textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .manage-posts-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .manage-posts-container li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .manage-posts-container li div {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .manage-posts-container li div button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+
+  .edit-btn {
+    margin-right: 6px;
+  }
+
+  .manage-posts-container h2 {
+    font-size: 18px;
+    text-align: center;
+  }
+}
+

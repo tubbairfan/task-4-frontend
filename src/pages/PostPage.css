@@ -1,0 +1,145 @@
+
+.post-page.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+.page.container {
+  margin-bottom: 2rem;
+}
+
+
+.post-page h1 {
+  font-size: 2.2rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+
+.post-page p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+.post-page p1 {
+ line-height: 25px;
+}
+
+.post-page img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+  margin: 1rem 0;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.post-page img:hover {
+  transform: scale(1.03);
+}
+
+
+.post-page div[dangerouslySetInnerHTML] {
+  line-height: 1.7;
+  color: #374151;
+  font-size: 1rem;
+}
+
+
+.comments-section {
+  margin-top: 2.5rem;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1.5rem;
+}
+
+
+.add-comment textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  resize: none;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-comment textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59,130,246,0.3);
+}
+
+.add-comment button {
+  padding: 0.5rem 1.2rem;
+  background-color: #3b82f6;
+  margin-bottom: 30px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.add-comment button:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+
+.comment-card {
+  background-color: #f3f4f6;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.8rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.2s ease;
+}
+
+.comment-card:hover {
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.comment-card p {
+  margin: 0;
+  color: #374151;
+}
+
+
+.comment-card button {
+  background-color: #ef4444;
+  border: none;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.comment-card button:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 768px) {
+  .post-page.container {
+    padding: 1rem;
+  }
+
+  .post-page img {
+    max-height: 250px;
+  }
+
+  .post-page h1 {
+    font-size: 1.8rem;
+  }
+}
